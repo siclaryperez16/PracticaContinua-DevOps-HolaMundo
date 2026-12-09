@@ -1,0 +1,12 @@
+{
+  "name": "practica-devops-hola-mundo",
+  "version": "1.0.0",
+  "description": "Aplicacion web Hola Mundo con Docker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
